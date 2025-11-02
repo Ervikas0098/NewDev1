@@ -1,0 +1,21 @@
+{
+  "name": "aptos-calculator",
+  "version": "1.0.0",
+  "private": true,
+  "homepage": "https://ervikas0098.github.io/aptos-calculator",
+  "scripts": {
+    "dev": "vite",
+    "build": "vite build",
+    "preview": "vite preview",
+    "predeploy": "npm run build",
+    "deploy": "gh-pages -d dist"
+  },
+  "dependencies": {
+    "react": "^18.2.0",
+    "react-dom": "^18.2.0"
+  },
+  "devDependencies": {
+    "vite": "^5.0.0",
+    "gh-pages": "^6.3.0"
+  }
+}
